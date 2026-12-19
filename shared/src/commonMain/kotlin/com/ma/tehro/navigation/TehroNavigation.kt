@@ -18,6 +18,7 @@ import androidx.navigation.toRoute
 import com.ma.tehro.common.LocationPermissionHandler
 import com.ma.tehro.common.navTypeOf
 import com.ma.tehro.common.ui.LinesScreen
+import com.ma.tehro.common.ui.GamesScreen
 import com.ma.tehro.common.ui.MapScreen
 import com.ma.tehro.common.ui.MapViewerScreen
 import com.ma.tehro.common.ui.MetroGuideScreen
@@ -41,6 +42,7 @@ import com.ma.tehro.feature.detail.StationDetail
 import com.ma.tehro.feature.feedback.Feedback
 import com.ma.tehro.feature.feedback.FeedbackViewModel
 import com.ma.tehro.feature.guide.MetroGuide
+import com.ma.tehro.feature.games.Games
 import com.ma.tehro.feature.line.LineViewModel
 import com.ma.tehro.feature.line.Lines
 import com.ma.tehro.feature.line.stations.Stations
@@ -102,7 +104,8 @@ fun TehroNavigation(
                 },
                 onMoreClick = { navController.navigate(MoreScreen) },
                 onMetroGuideClick = { navController.navigate(MetroGuideScreen) },
-                onSearchClick = { navController.navigate(StationSearchScreen) }
+                onSearchClick = { navController.navigate(StationSearchScreen) },
+                onGamesClick = { navController.navigate(GamesScreen) }
             )
         }
 
@@ -397,6 +400,10 @@ fun TehroNavigation(
                 viewModel = podcastViewModel,
                 onBack = navController::navigateUp
             )
+        }
+
+        baseComposable<GamesScreen> {
+            Games(onBack = navController::navigateUp)
         }
 
         baseComposable<MoreScreen> {

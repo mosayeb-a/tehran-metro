@@ -23,6 +23,7 @@ import androidx.compose.material.icons.automirrored.rounded.Send
 import androidx.compose.material.icons.filled.HdrStrong
 import androidx.compose.material.icons.filled.MyLocation
 import androidx.compose.material.icons.rounded.Map
+import androidx.compose.material.icons.rounded.SportsEsports
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -48,7 +49,8 @@ fun DrawerContent(
     onPathFinderClick: () -> Unit,
     onMetroMapClick: () -> Unit,
     onMoreClick: () -> Unit,
-    onMetroGuideClick: () -> Unit
+    onMetroGuideClick: () -> Unit,
+    onGamesClick: () -> Unit = {}
 ) {
     Column(
         modifier = Modifier
@@ -106,6 +108,14 @@ fun DrawerContent(
                     BilingualName(fa = "راهنمای مترو", en = "METRO GUIDE"),
                     onMetroGuideClick,
                     imageVector = Icons.AutoMirrored.Rounded.Help
+                )
+            }
+
+            item("games") {
+                DrawerItem(
+                    BilingualName(fa = "بازی‌ها", en = "MINI GAMES"),
+                    onGamesClick,
+                    imageVector = Icons.Rounded.SportsEsports
                 )
             }
 

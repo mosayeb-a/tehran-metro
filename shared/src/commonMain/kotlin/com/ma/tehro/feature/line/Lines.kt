@@ -55,6 +55,7 @@ fun Lines(
     onMoreClick: () -> Unit,
     onMetroGuideClick: () -> Unit,
     onSearchClick: () -> Unit,
+    onGamesClick: () -> Unit = {},
 ) {
     val screenHeight = getWindowHeight()
 
@@ -101,6 +102,10 @@ fun Lines(
                 onMetroGuideClick = {
                     coroutineScope.launch { drawerState.close() }
                     onMetroGuideClick()
+                },
+                onGamesClick = {
+                    coroutineScope.launch { drawerState.close() }
+                    onGamesClick()
                 },
             )
         }

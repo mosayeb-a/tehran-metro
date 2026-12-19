@@ -67,3 +67,6 @@ object PodcastListScreen
 
 @Serializable
 object StationSearchScreen
+
+@Serializable
+object GamesScreen
