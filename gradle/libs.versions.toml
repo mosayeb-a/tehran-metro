@@ -1,4 +1,5 @@
 [versions]
+leaflekt = "1.1.1"
 appVersionName = "1.6.0"
 appVersionCode = "14"
 
@@ -20,7 +21,6 @@ activityCompose = "1.13.0"
 ksp = "2.3.10"
 material3 = "1.12.0-alpha03"
 materialIconsExtended = "1.7.3"
-osmdroidAndroid = "6.1.20"
 mockk = "1.14.11"
 kotlinxCoroutinesTest = "1.11.0"
 coil = "3.6.1"
@@ -41,6 +41,7 @@ androidDesugar = "2.1.5"
 sqlDelight = "2.3.2"
 
 [libraries]
+leaflekt-compose = { module = "io.github.binayshaw7777:leaflekt-compose", version.ref = "leaflekt" }
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
 androidx-datastore-preferences = { module = "androidx.datastore:datastore-preferences", version.ref = "datastorePreferences" }
 
@@ -82,7 +83,6 @@ material-icons-extended = { module = "org.jetbrains.compose.material:material-ic
 material3 = { module = "org.jetbrains.compose.material3:material3", version.ref = "material3" }
 material3-android = { module = "androidx.compose.material3:material3", version = "1.5.0-alpha17" }
 
-osmdroid-android = { module = "org.osmdroid:osmdroid-android", version.ref = "osmdroidAndroid" }
 
 mockk = { module = "io.mockk:mockk", version.ref = "mockk" }
 

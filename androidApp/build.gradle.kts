@@ -102,8 +102,6 @@ dependencies {
     implementation(libs.koin.core)
     implementation(libs.koin.android)
 
-    implementation(libs.osmdroid.android)
-
     coreLibraryDesugaring(libs.android.desugar)
 
     implementation(projects.shared)
